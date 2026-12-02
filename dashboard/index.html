@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>EcoCampus Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div>Smart Classroom Automation System
+<h1>Dashboard</h1><p>Live classroom monitoring and energy analytics</p>
+</div><b id="connection">● Connecting...</b></header>
+<main><section class="banner"><div><small>ROOM</small><h2 id="room">A101</h2></div><div><small>OCCUPANCY</small><h2 id="occupancy">--</h2></div></section>
+<section class="grid">
+<div class="card">🌡️ Temperature<strong><span id="temperature">--</span> °C</strong></div>
+<div class="card">☀️ Ambient Light<strong><span id="light">--</span> lux</strong></div>
+<div class="card">⚡ Current Power<strong><span id="power">--</span> W</strong></div>
+<div class="card">🔋 Energy Today<strong><span id="energy">--</span> kWh</strong></div>
+<div class="card">💡 Lights<strong id="lights">--</strong></div>
+<div class="card">🌀 Fan<strong id="fan">--</strong></div></section>
+<section class="banner saving"><div><small>ESTIMATED SAVING TODAY</small><h2>₹<span id="saving">--</span></h2></div><p id="updated">Waiting for data…</p></section></main>
+<script src="script.js"></script>
+</body>
+</html>
